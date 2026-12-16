@@ -365,11 +365,13 @@
 </main>
 
 <footer>
-  © 2027 Kareta Anuncia. Todos los derechos reservados.
+  © <span id="currentYear">2026</span> Kareta Anuncia. Todos los derechos reservados.
 </footer>
 
 <script>
   document.addEventListener('DOMContentLoaded', function() {
+    var yearEl = document.getElementById('currentYear');
+    if (yearEl) yearEl.textContent = new Date().getFullYear();
     var form = document.querySelector('.contact-form');
     var statusEl = document.getElementById('formStatus');
     if (form) {
